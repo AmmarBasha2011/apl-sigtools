@@ -1,20 +1,20 @@
 {
-  "name": "sigtools",
-  "package": "sigtools",
-  "version": "1.0.0",
-  "title": "مكتبة sigtools — مكتبة sigtools للغة APL للغة APL",
-  "description": "مكتبة sigtools للغة APL. كلمات عربية للغة APL تلف حزمة sigtools.",
-  "entry": "sigtools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sigtools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sigtools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sigtools"
+ "name": "sigtools",
+ "package": "sigtools",
+ "version": "1.0.0",
+ "title": "مكتبة sigtools للغة APL",
+ "description": "مكتبة sigtools للغة APL. كلمات عربية للغة APL تلف حزمة sigtools.",
+ "entry": "sigtools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sigtools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sigtools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sigtools"
 }
