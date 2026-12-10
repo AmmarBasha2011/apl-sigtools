@@ -3,7 +3,7 @@
  "package": "sigtools",
  "version": "1.0.0",
  "title": "مكتبة sigtools للغة APL",
- "description": "مكتبة sigtools للغة APL. كلمات عربية للغة APL تلف حزمة sigtools.",
+ "description": "التعامل مع توقيعات الدوال بأسماء عربية: التعديل والتغليف.",
  "entry": "sigtools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
